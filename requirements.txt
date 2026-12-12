@@ -1,0 +1,10 @@
+# Libraries needed to run teleco_churn.ipynb
+# Tested with Python 3.12.10
+# Install with:  pip install -r requirements.txt
+
+pandas==3.1.2          # data tables (DataFrame), cleaning
+numpy==2.5.5           # numerical arrays and maths
+matplotlib==3.11.2     # base plotting
+seaborn==0.13.2        # statistical charts built on matplotlib
+scikit-learn==1.9.1    # preprocessing, KNN, Logistic Regression, Random Forest, grid search, metrics
+notebook==7.6.6        # Jupyter Notebook, to open and run the .ipynb file
